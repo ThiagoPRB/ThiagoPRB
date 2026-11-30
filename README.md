@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou Thiago 👋
 
-<!--
-**ThiagoPRB/ThiagoPRB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho interesse em desenvolvimento de software e gosto de aprender
+criando projetos práticos.
 
-Here are some ideas to get you started:
+## 💻 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+
+## 🚀 Projetos em destaque
+
+- **[Nome do projeto]** — [O que ele faz e quais tecnologias utiliza.]
+- **[Nome do projeto]** — [O que ele faz e quais tecnologias utiliza.]
+
+## 📫 Contato
+
+- [LinkedIn](LINK_DO_LINKEDIN)
+- [E-mail profissional](mailto:SEU_EMAIL)
