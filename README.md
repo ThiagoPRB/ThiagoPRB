@@ -9,10 +9,11 @@ criando projetos práticos.
 
 ## 🚀 Projetos em destaque
 
-- **[Nome do projeto]** — [O que ele faz e quais tecnologias utiliza.]
-- **[Nome do projeto]** — [O que ele faz e quais tecnologias utiliza.]
+- JOGO-SLA_RPG — Um RPG de terminal em Python, criado por dois amigos como projeto de aprendizado e diversão. O jogo está em desenvolvimento e suas mecânicas ainda podem mudar.
+
+
 
 ## 📫 Contato
 
-- [LinkedIn](LINK_DO_LINKEDIN)
-- [E-mail profissional](mailto:SEU_EMAIL)
+- [LinkedIn](https://www.linkedin.com/feed/)
+- [E-mail profissional](thiago.flay15@gmail.com)
